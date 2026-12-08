@@ -1,6 +1,6 @@
-# PRLens
+# Arbiter
 
-AI-powered GitHub Pull Request reviewer. Paste a PR URL → PRLens pulls the real diff through the
+AI-powered GitHub Pull Request reviewer. Paste a PR URL → Arbiter pulls the real diff through the
 GitHub REST API, feeds a structured state to **TypeSafe's Jev** model as 13 narrow typed questions,
 and renders the returned judgments as an engineering review dashboard.
 
